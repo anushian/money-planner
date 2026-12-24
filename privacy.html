@@ -18,13 +18,13 @@ h1{font-size:30px;margin:8px 0 4px}h2{font-size:20px;margin:32px 0 4px}a{color:#
 <h2>What it reads</h2>
 <ul>
 <li><strong>Google Sheets:</strong> the household's planner Sheet, to show and update the plan. Google's permission covers all your Sheets, but the app opens only the planner Sheet set in it.</li>
-<li><strong>Gmail (read only, off until you turn it on):</strong> it searches for emails from the banks, card companies, Interac e-Transfer, PayPal and bill senders it knows. To find a new card or bill, it also searches all senders for words like “statement”, “bill” and “payment due” in the subject, and opens only the ones that look like a card statement or a bill. You can turn that part off. You can also add a second inbox of your own, such as a household one. Google's permission covers your whole mailbox, but the app asks only for those emails.</li>
+<li><strong>Gmail (read only, off until you turn it on):</strong> it searches for emails from the banks, card companies, Interac e-Transfer, PayPal and bill senders it knows, and for credit report alerts from Borrowell and BMO Credit Coach. To find a new card or bill, it also searches all senders for words like “statement”, “bill” and “payment due” in the subject, and opens only the ones that look like a card statement or a bill. You can turn that part off. You can also add a second inbox of your own, such as a household one. Google's permission covers your whole mailbox, but the app asks only for those emails.</li>
 <li><strong>Your Google email address:</strong> to know who is using the app.</li>
 <li><strong>Photos, files and voice:</strong> only what you add yourself.</li>
 </ul>
 <h2>Where it is kept</h2>
 <ul>
-<li>In your household's Google Sheet: amounts, dates, shop names, the last digits of card and account numbers, and your email address. If the app can't understand a bank or card email, it may keep that email's subject and a short sample, with long numbers hidden, so the reader can be fixed. When it finds a new card or bill, it keeps the company’s name and web address, the amount, the date, the last digits and which inbox it was in, and asks the household about it.</li>
+<li>In your household's Google Sheet: amounts, dates, shop names, the last digits of card and account numbers, and your email address. If the app can't understand a bank or card email, it may keep that email's subject and a short sample, with long numbers hidden, so the reader can be fixed. When it finds a new card or bill, it keeps the company’s name and web address, the amount, the date, the last digits and which inbox it was in, and asks the household about it. From a credit report alert it keeps whose report it is about, the date, the credit bureau and what kind of change it was (such as “new account”), and your answer. Credit scores are kept only if you add them.</li>
 <li>On your phone: an encrypted copy, so the app opens without internet, any keys you type in, and the pass for each bank you connect.</li>
 <li><strong>If you share your connections with your other phones:</strong> the Sheet also holds an encrypted copy of those keys and bank passes. It can only be opened with a code that goes from one phone to another when you tap Allow (or scan it yourself). The code is never readable in the Sheet: it is locked so that only the phone you allowed can open it, and removed after use.</li>
 </ul>
@@ -32,7 +32,7 @@ h1{font-size:30px;margin:8px 0 4px}h2{font-size:20px;margin:32px 0 4px}a{color:#
 <h2>Who it is shared with</h2>
 <p>Nobody, except services you connect yourself:</p>
 <ul>
-<li>If you add a key for an AI service (Anthropic, OpenAI or Google Gemini), what you ask it to read, such as a photo of a bill, is sent to that service, along with the plan details it needs to match it. It may also send shop and product names, and examples of how you sorted earlier ones, to choose a category. Some of those shop names come from card emails, if you turned email reading on.</li>
+<li>If you add a key for an AI service (Anthropic, OpenAI or Google Gemini), what you ask it to read, such as a photo of a bill, is sent to that service, along with the plan details it needs to match it. For a screenshot of a credit score, only the picture and today’s date are sent. It may also send shop and product names, and examples of how you sorted earlier ones, to choose a category. Some of those shop names come from card emails, if you turned email reading on.</li>
 <li>If you connect YNAB, the app reads from and writes to your YNAB budget.</li>
 <li>If you connect a bank through Plaid, you sign in on Plaid's or your bank's own page. The app never sees your bank password. Plaid gives the app balances and transactions.</li>
 </ul>

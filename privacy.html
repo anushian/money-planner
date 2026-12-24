@@ -13,19 +13,20 @@ h1{font-size:30px;margin:8px 0 4px}h2{font-size:20px;margin:32px 0 4px}a{color:#
 <body><main>
 <p><a href="./">Money Planner</a></p>
 <h1>Privacy policy</h1>
-<p>Last updated: December 23, 2026</p>
+<p>Last updated: December 24, 2026</p>
 <p>Money Planner is a private app for one household. The app has no server of its own that collects your data. It runs on your phone and talks to Google, and to any other service you choose to connect.</p>
 <h2>What it reads</h2>
 <ul>
 <li><strong>Google Sheets:</strong> the household's planner Sheet, to show and update the plan. Google's permission covers all your Sheets, but the app opens only the planner Sheet set in it.</li>
-<li><strong>Gmail (read only, off until you turn it on):</strong> it searches for emails from the banks and card companies it knows. Google's permission covers your whole mailbox, but the app asks only for those emails.</li>
+<li><strong>Gmail (read only, off until you turn it on):</strong> it searches for emails from the banks, card companies, Interac e-Transfer, PayPal and bill senders it knows. You can also add a second inbox of your own, such as a household one. Google's permission covers your whole mailbox, but the app asks only for those emails.</li>
 <li><strong>Your Google email address:</strong> to know who is using the app.</li>
 <li><strong>Photos, files and voice:</strong> only what you add yourself.</li>
 </ul>
 <h2>Where it is kept</h2>
 <ul>
 <li>In your household's Google Sheet: amounts, dates, shop names, the last digits of card and account numbers, and your email address. If the app can't understand a bank or card email, it may keep that email's subject and a short sample, with long numbers hidden, so the reader can be fixed.</li>
-<li>On your phone: an encrypted copy, so the app opens without internet, and any keys you type in.</li>
+<li>On your phone: an encrypted copy, so the app opens without internet, any keys you type in, and the pass for each bank you connect.</li>
+<li><strong>If you share your connections with your other phones:</strong> the Sheet also holds an encrypted copy of those keys and bank passes. It can only be opened with a code that you scan from one phone to another. The code is never in the Sheet.</li>
 </ul>
 <p>Everyone who has access to the Sheet can see what is in it.</p>
 <h2>Who it is shared with</h2>
@@ -33,8 +34,9 @@ h1{font-size:30px;margin:8px 0 4px}h2{font-size:20px;margin:32px 0 4px}a{color:#
 <ul>
 <li>If you add a key for an AI service (Anthropic, OpenAI or Google Gemini), what you ask it to read, such as a photo of a bill, is sent to that service, along with the plan details it needs to match it. It may also send shop and product names, and examples of how you sorted earlier ones, to choose a category. Some of those shop names come from card emails, if you turned email reading on.</li>
 <li>If you connect YNAB, the app reads from and writes to your YNAB budget.</li>
+<li>If you connect a bank through Plaid, you sign in on Plaid's or your bank's own page. The app never sees your bank password. Plaid gives the app balances and transactions.</li>
 </ul>
-<p>Data is never sold, and never used for ads or to train AI models by the app's maker. The emails themselves are not sent to AI services.</p>
+<p>Data is never sold, and never used for ads or to train AI models by the app's maker. Emails are not sent to AI services, unless you turn on "let your AI read it" yourself: then an email of the kinds above that the app can't understand is sent to the AI service you set up, with long numbers hidden. You can turn it off again at any time.</p>
 <p>Money Planner's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 <h2>How to stop it or delete your data</h2>
 <ul>
